@@ -17,7 +17,7 @@ Profiles are stored as sibling files with a suffix:
 ### npm
 
 ```bash
-npm i -g codex-profile
+npm i -g @alphaedge/codex-profile
 ```
 
 ### Homebrew
@@ -49,7 +49,7 @@ codex-profile switch bk
 3. Publish:
    ```bash
    npm login
-   npm publish --access public
+   npm publish
    ```
 
 ## Release to Homebrew

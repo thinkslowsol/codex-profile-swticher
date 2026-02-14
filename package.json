@@ -1,5 +1,5 @@
 {
-  "name": "codex-profile",
+  "name": "@alphaedge/codex-profile",
   "version": "0.1.0",
   "description": "Switch between Codex config/auth profiles",
   "license": "MIT",
@@ -26,5 +26,8 @@
   "bugs": {
     "url": "https://github.com/REPO_OWNER/codex-profile/issues"
   },
-  "homepage": "https://github.com/REPO_OWNER/codex-profile#readme"
+  "homepage": "https://github.com/REPO_OWNER/codex-profile#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }
