@@ -1,0 +1,30 @@
+{
+  "name": "codex-profile",
+  "version": "0.1.0",
+  "description": "Switch between Codex config/auth profiles",
+  "license": "MIT",
+  "bin": {
+    "codex-profile": "bin/codex-profile"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "cli",
+    "config"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/REPO_OWNER/codex-profile.git"
+  },
+  "bugs": {
+    "url": "https://github.com/REPO_OWNER/codex-profile/issues"
+  },
+  "homepage": "https://github.com/REPO_OWNER/codex-profile#readme"
+}
